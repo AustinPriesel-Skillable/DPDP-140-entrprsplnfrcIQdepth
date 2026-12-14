@@ -639,6 +639,7 @@ In this task, you add an **Operating Expenses** aggregate row at the same level 
     `Operating Expenses`
 
 1. Verify that the remaining settings on the **General** tab match the following values:
+
     - **Configure as** (under **Closed Period**) - **Aggregate**
     - **Aggregate children rows with** - **Sum**
     - **Include in total** - selected
@@ -687,6 +688,7 @@ In this task, you add an **Operating Expenses** aggregate row at the same level 
     The **Row updated successfully** message appears. The row is renamed **Selling & Marketing**, with the type **Data Source** and the configuration **All > Selling & Marketing**.
 
 1. Repeat steps 7 to 15 to add each of the following child rows under **Operating Expenses**. For each row, enter the row name in the **Row Name** box and in the search box, and then select the matching source row:
+
     - **Row Name** and search term - `Outbound Distribution & Logistics`; **Choose Close Period Source Row** - **All > Outbound Distribution & Logistics**
     - `General & Administrative` - **All > General & Administrative**
     - `Research & Product Development` - **All > Research & Product Development**
@@ -717,6 +719,7 @@ In this task, you add an **Operating Expenses** aggregate row at the same level 
     ![Screenshot 57](https://raw.githubusercontent.com/technofocus-pte/entrprsplnfrcIQdepth/refs/heads/main/Cloudslice/Labguides/Lab%2004/media/image57.png)
 
     **Net Profit** is now configured as the root node of the row model.
+
 
 ### Task 5: View the row model
 

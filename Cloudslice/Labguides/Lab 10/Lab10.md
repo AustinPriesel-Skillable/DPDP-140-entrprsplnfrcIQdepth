@@ -1,4 +1,4 @@
-# Lab 10: Build an integrated planning canvas with what-if simulation, PowerTable, and Intelligence Sheets 
+# Lab 10: Build an integrated planning canvas with what-if simulation, PowerTable, and Intelligence Sheets
 
 ## Introduction
 

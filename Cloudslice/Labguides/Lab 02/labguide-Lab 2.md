@@ -62,7 +62,6 @@ In this task, you create a new Planning sheet named `Forecast` and lay out the p
 
     ![](https://raw.githubusercontent.com/technofocus-pte/entrprsplnfrcIQdepth/refs/heads/main/Cloudslice/Labguides/Lab%2002/media/image3.png)
 
-
     The **Forecast** sheet is added to the **Explorer** pane and opens.
 
 1. In the **Data** pane, expand **Semantic Model** \> **Dim skus**.

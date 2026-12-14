@@ -1,4 +1,4 @@
-## Lab 08: Build an interactive financial performance dashboard with Intelligence Sheets
+# Lab 08: Build an interactive financial performance dashboard with Intelligence Sheets
 
 ## Introduction
 

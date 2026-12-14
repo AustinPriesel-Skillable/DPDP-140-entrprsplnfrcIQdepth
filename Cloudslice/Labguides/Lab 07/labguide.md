@@ -162,7 +162,7 @@ In this task, you change a value in the **assets** sheet, submit it for review, 
 
 1. In Microsoft Teams, select **Chat**.
 
-1. Select the chat that shows your user name followed by +++(You)+++.
+1. Select the chat that shows your user name followed by `(You)`.
 
     ![Screenshot 11](https://raw.githubusercontent.com/technofocus-pte/entrprsplnfrcIQdepth/refs/heads/main/Cloudslice/Labguides/Lab%2007/media/image11.png)
 
@@ -773,7 +773,6 @@ In this task, you delete the workspace that contains the lab items, including th
     ![Screenshot 59](https://raw.githubusercontent.com/technofocus-pte/entrprsplnfrcIQdepth/refs/heads/main/Cloudslice/Labguides/Lab%2007/media/image59.png)
 
     Fabric deletes the workspace and removes it from the **Workspaces** list.
-
 
 
 ## Summary

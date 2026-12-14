@@ -111,7 +111,8 @@ In this task, you create a SQL database named `fabric_plan_training` in the trai
 1. Select **SQL database**.
 
     The **New SQL database** dialog box opens.
-       ![Screenshot 5](https://raw.githubusercontent.com/technofocus-pte/entrprsplnfrcIQdepth/refs/heads/main/Cloudslice/Labguides/Lab%2006/media/image5.png)
+
+    ![Screenshot 5](https://raw.githubusercontent.com/technofocus-pte/entrprsplnfrcIQdepth/refs/heads/main/Cloudslice/Labguides/Lab%2006/media/image5.png)
 
 1. In the **New SQL database** dialog box, enter the following details:
 
@@ -1210,7 +1211,7 @@ In this optional task, you use the **Form Editor** to update the same fields acr
     The selected rows show the new **Location** and **Status** values, and the count on the **Preview Changes** button increases.
 
 
-### Task 5:Update multiple rows with Bulk Edit
+### Task 5: Update multiple rows with Bulk Edit
 
 In this optional task, you use **Bulk Edit** to apply several actions to a group of selected rows. Bulk actions can offset values, set new values, or clear cells, so you can make complex changes without editing each row.
 
@@ -1342,7 +1343,6 @@ In this optional task, you use the **Find and Replace** feature to find a value 
 1. If the **Save Changes?** dialog box appears, select **Proceed**.
 
     The updated **Manufacturer** values are saved to the database.
-
 
 
 ## Summary
